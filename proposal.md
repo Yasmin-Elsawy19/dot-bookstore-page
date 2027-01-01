@@ -1,6 +1,6 @@
 # Dot Bookstore: Website Overhaul Proposal
 
-Author: Yasmin Elsawy · Group 1 · 2 January 2027
+Author: Yasmin Elsawy · Group 1 · 1 January 2027
 
 ## 1. Today’s site
 
@@ -42,7 +42,7 @@ Online ordering is a later step, after the catalogue data is reliable.
 
 ## 5. Tools
 
-- **Front end:** HTML, CSS and JavaScript
+- **Front end:** HTML, CSS and JavaScript, with a responsive mobile-first layout
 - **Back end:** Node.js with Express (REST API)
 - **Database:** PostgreSQL
 - **Hosting:** GitHub Pages for the front end; a separate server host for the API and database
