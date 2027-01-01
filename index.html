@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dot Bookstore: ask to be notified when a book is back in stock.">
+  <title>Dot Bookstore</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 32rem; margin: 0 auto; padding: 1.5rem; color: #1f2933; background: #fff; line-height: 1.6; }
+    label { display: block; margin-top: 1rem; font-weight: 600; }
+    input, button { font: inherit; width: 100%; box-sizing: border-box; padding: 0.7rem; margin-top: 0.25rem; border-radius: 6px; }
+    input { border: 1px solid #52606d; }
+    button { margin-top: 1.25rem; border: 0; background: #1d4ed8; color: #fff; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Dot Bookstore</h1>
+    <p>Is a book out of stock? Leave your details and ask to be notified.</p>
+    <h2>Notify me</h2>
+    <form id="notify">
+      <label for="book">Book title</label>
+      <input id="book" name="book" required>
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <button type="submit">Notify me</button>
+    </form>
+    <p id="message" role="status"></p>
+  </main>
+  <script>
+    document.getElementById('notify').addEventListener('submit', (event) => {
+      event.preventDefault();
+      document.getElementById('message').textContent =
+        'This is a demo page: your request was not saved.';
+    });
+  </script>
+</body>
+</html>
